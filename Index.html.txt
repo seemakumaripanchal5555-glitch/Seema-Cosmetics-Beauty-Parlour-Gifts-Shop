@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Seema Cosmetics | Beauty Parlour & Gifts</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #fff5f8;
+        }
+        header {
+            background-color: #d63384;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+        nav {
+            text-align: center;
+            background: #ff99c8;
+            padding: 10px;
+        }
+        nav a {
+            text-decoration: none;
+            color: black;
+            margin: 15px;
+            font-weight: bold;
+        }
+        section {
+            padding: 20px;
+            text-align: center;
+        }
+        .btn {
+            background: #d63384;
+            color: white;
+            padding: 10px 20px;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        footer {
+            background: #d63384;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Seema Cosmetics</h1>
+    <p>Beauty Parlour & Gifts Shop</p>
+    <p>Serving Customers Since 2025</p>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<section id="about">
+    <h2>About Us</h2>
+    <p>
+        Welcome to Seema Cosmetics, Beauty Parlour & Gifts Shop.
+        Located in Jeevan Nagar Part 2, Gounchi, Ballabgarh,
+        Faridabad, Haryana.
+        We provide quality cosmetic products, professional beauty services,
+        and beautiful gift items at affordable prices.
+    </p>
+</section>
+
+<section id="services">
+    <h2>Our Services</h2>
+    <p>✔ Cosmetic Products</p>
+    <p>✔ Beauty Parlour Services</p>
+    <p>✔ Gift Items for All Occasions</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Us</h2>
+    <p>📍 Jeevan Nagar Part 2, Gounchi, Ballabgarh, Faridabad, Haryana</p>
+    <p>📞 +91-XXXXXXXXXX</p>
+    <a href="tel:+91XXXXXXXXXX" class="btn">Call Now</a>
+</section>
+
+<footer>
+    <p>© 2025 Seema Cosmetics | All Rights Reserved</p>
+</footer>
+
+</body>
+</html>
